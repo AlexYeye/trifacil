@@ -2,6 +2,8 @@
 
 Resolve circuitos **trifásicos** da disciplina de Circuitos Elétricos 2 e mostra a **resolução passo a passo**, do jeito que se faz no caderno.
 
+**👉 Use agora: https://alexyeye.github.io/trifacil/**
+
 ![Tela do TriFácil resolvendo um circuito Y-Y desequilibrado com neutro](docs/screenshot.png)
 
 ## O que ele resolve

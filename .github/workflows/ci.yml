@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: # permite rodar e publicar de novo pela aba Actions
 
 permissions:
   contents: read
